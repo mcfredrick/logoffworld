@@ -3039,5 +3039,33 @@
     "date_added": "2026-11-21",
     "connection_share": "Watched a window for ten seconds. A man carried a lamp down the street. Share this, then close this and go look at something that is not glowing.",
     "rebel_share": "Did not pick a window. Picked a wall instead, and honestly it had more to say. Share this, then log off and go look at anything that is not a screen."
+  },
+  {
+    "id": "p452",
+    "text": "Notice one tiny leaf and give it a name like a woodland detective.",
+    "date_added": "2026-11-23",
+    "connection_share": "I named a leaf Gerald. It was a real leaf, outside, doing nothing for anyone. Share this, then close the app and go find your own Gerald.",
+    "rebel_share": "Skipped the leaf. Went outside anyway and named nothing, which felt fine. Share this if you like, then leave this place and touch something that grows."
+  },
+  {
+    "id": "p453",
+    "text": "Share a favorite song with a friend and ask what memory it brings up.",
+    "date_added": "2026-11-23",
+    "connection_share": "Sent a friend a song. She called twenty minutes later to talk about her father's kitchen. Share this, then go be someone's phone call instead of their feed.",
+    "rebel_share": "Didn't send the song. Kept it, played it loud, remembered things alone. Equally human. Share this, then put the phone down and go listen properly."
+  },
+  {
+    "id": "p454",
+    "text": "Follow the path of a butterfly for thirty seconds just to see where it flutters.",
+    "date_added": "2026-11-23",
+    "connection_share": "Followed a butterfly for thirty seconds. It went nowhere useful and I loved it. Share this, then step outside and follow something with no purpose at all.",
+    "rebel_share": "Ignored the butterfly. Watched a dog instead, longer and better. That counts too. Share this, then go outside and be distracted by whatever's actually there."
+  },
+  {
+    "id": "p455",
+    "text": "Take a deep breath and listen for the nearest bird's opinion about the day.",
+    "date_added": "2026-11-23",
+    "connection_share": "A bird near my window had opinions about the day. All of them correct. Share this, then close the tab and go stand somewhere and listen to one.",
+    "rebel_share": "Didn't ask the bird. Had my own opinion of the day and kept it to myself. Share this, then leave here and have a thought no one gets to grade."
   }
 ]

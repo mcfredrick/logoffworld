@@ -1131,6 +1131,14 @@
     {
       "id": "c283",
       "text": "I chose to show up anyway"
+    },
+    {
+      "id": "c284",
+      "text": "I checked in and stayed awhile"
+    },
+    {
+      "id": "c285",
+      "text": "I logged off and lived a little"
     }
   ],
   "rebel": [
@@ -2621,6 +2629,10 @@
     {
       "id": "r372",
       "text": "I let curiosity lead the way"
+    },
+    {
+      "id": "r373",
+      "text": "I chose a different kind of awesome"
     }
   ]
 }
