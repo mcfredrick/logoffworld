@@ -1139,6 +1139,14 @@
     {
       "id": "c285",
       "text": "I logged off and lived a little"
+    },
+    {
+      "id": "c286",
+      "text": "I followed through, softly today"
+    },
+    {
+      "id": "c287",
+      "text": "I didn't overthink it today"
     }
   ],
   "rebel": [
@@ -2633,6 +2641,18 @@
     {
       "id": "r373",
       "text": "I chose a different kind of awesome"
+    },
+    {
+      "id": "r374",
+      "text": "I chased a little joy"
+    },
+    {
+      "id": "r375",
+      "text": "I made a detour worth taking"
+    },
+    {
+      "id": "r376",
+      "text": "I wandered into something good"
     }
   ]
 }

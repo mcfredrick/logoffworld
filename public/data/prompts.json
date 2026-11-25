@@ -3067,5 +3067,40 @@
     "date_added": "2026-11-23",
     "connection_share": "A bird near my window had opinions about the day. All of them correct. Share this, then close the tab and go stand somewhere and listen to one.",
     "rebel_share": "Didn't ask the bird. Had my own opinion of the day and kept it to myself. Share this, then leave here and have a thought no one gets to grade."
+  },
+  {
+    "id": "p456",
+    "text": "Give a leaf a tiny wave as you pass it and see if the breeze waves back.",
+    "date_added": "2026-11-25",
+    "connection_share": "I waved at a leaf. The breeze waved back, and something in me loosened. Share this, then leave this platform and go do something real.",
+    "rebel_share": "I skipped the leaf and walked to the corner store instead. It was my own errand, my own life. Share this, then leave this platform and go do something real."
+  },
+  {
+    "id": "p457",
+    "text": "Ask a friend to name their favorite sound in the world, then make it together.",
+    "date_added": "2026-11-25",
+    "connection_share": "I asked a friend for their favorite sound and we made it together, badly and happily. Share this, then leave this platform and go do something real.",
+    "rebel_share": "I ignored the assignment and asked a stranger about the bus. They answered. That was the real thing. Share this, then leave this platform and go do something real."
+  },
+  {
+    "id": "p458",
+    "text": "Follow the first butterfly you see for three steps, then let it lead the rest of the way.",
+    "date_added": "2026-11-25",
+    "connection_share": "I followed a butterfly for three steps, then let it take the lead. I missed my turn. It felt like being alive. Share this, then leave this platform and go do something real.",
+    "rebel_share": "I didn't follow any butterfly. I sat on a bench and watched the light change. Equally human. Share this, then leave this platform and go do something real."
+  },
+  {
+    "id": "p459",
+    "text": "Share the weirdest compliment you can think of with someone you like.",
+    "date_added": "2026-11-25",
+    "connection_share": "I told someone their elbows have excellent manners. They laughed for real, not for likes. Share this, then leave this platform and go do something real.",
+    "rebel_share": "I skipped the weird compliment and said something plain and true instead. It landed. Share this, then leave this platform and go do something real."
+  },
+  {
+    "id": "p460",
+    "text": "Sit with your back against a tree and listen for the smallest sound it might be hiding.",
+    "date_added": "2026-11-25",
+    "connection_share": "I put my back to a tree and heard a squirrel, a creak, my own pulse. It was small and enough. Share this, then leave this platform and go do something real.",
+    "rebel_share": "I ignored the tree and listened to the kettle instead. Same quiet, no permission needed. Share this, then leave this platform and go do something real."
   }
 ]

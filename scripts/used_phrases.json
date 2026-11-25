@@ -1,14 +1,6 @@
 {
   "connection": [
     {
-      "text": "I took the plunge today eagerly",
-      "date": "2026-08-25"
-    },
-    {
-      "text": "I logged the prompt, feeling light",
-      "date": "2026-08-25"
-    },
-    {
       "text": "I gave it a shot today",
       "date": "2026-08-29"
     },
@@ -395,25 +387,17 @@
     {
       "text": "I logged off and lived a little",
       "date": "2026-11-23"
+    },
+    {
+      "text": "I followed through, softly today",
+      "date": "2026-11-25"
+    },
+    {
+      "text": "I didn't overthink it today",
+      "date": "2026-11-25"
     }
   ],
   "rebel": [
-    {
-      "text": "I chose joy instead",
-      "date": "2026-08-25"
-    },
-    {
-      "text": "My way my joy today",
-      "date": "2026-08-25"
-    },
-    {
-      "text": "My day my rules my fun",
-      "date": "2026-08-25"
-    },
-    {
-      "text": "I logged out to play",
-      "date": "2026-08-25"
-    },
     {
       "text": "I did my own thing, felt great",
       "date": "2026-08-29"
@@ -925,6 +909,18 @@
     {
       "text": "I chose a different kind of awesome",
       "date": "2026-11-23"
+    },
+    {
+      "text": "I chased a little joy",
+      "date": "2026-11-25"
+    },
+    {
+      "text": "I made a detour worth taking",
+      "date": "2026-11-25"
+    },
+    {
+      "text": "I wandered into something good",
+      "date": "2026-11-25"
     }
   ]
 }
