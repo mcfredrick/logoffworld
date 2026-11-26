@@ -3102,5 +3102,40 @@
     "date_added": "2026-11-25",
     "connection_share": "I put my back to a tree and heard a squirrel, a creak, my own pulse. It was small and enough. Share this, then leave this platform and go do something real.",
     "rebel_share": "I ignored the tree and listened to the kettle instead. Same quiet, no permission needed. Share this, then leave this platform and go do something real."
+  },
+  {
+    "id": "p461",
+    "text": "Pick a leaf that looks like it’s waving and introduce it to a friend.",
+    "date_added": "2026-11-26",
+    "connection_share": "The leaf waved. I introduced it to a friend. It felt real, briefly. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped the leaf and named a chair instead. It counts. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p462",
+    "text": "Follow a butterfly at a respectful distance and see where your feet take you.",
+    "date_added": "2026-11-26",
+    "connection_share": "I followed a butterfly until my feet found a new road. It felt real. The inbox survived. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I let the butterfly go and followed my shoe instead. It went nowhere. It counted. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p463",
+    "text": "Ask someone nearby what color the sky reminds them of today.",
+    "date_added": "2026-11-26",
+    "connection_share": "I asked someone nearby, and the sky became a color with opinions. It felt real. We looked up. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I asked a cloud instead. It stayed vague. It counts. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p464",
+    "text": "Dance for thirty seconds every time you notice a patch of sunlight on the floor.",
+    "date_added": "2026-11-26",
+    "connection_share": "I danced at the sunlight like a small, embarrassed appliance. It felt real and ridiculous. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped dancing and watched the sunlight do it alone. Equally valid. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p465",
+    "text": "Make up a tiny poem about the nearest potted plant and whisper it to anyone listening.",
+    "date_added": "2026-11-26",
+    "connection_share": "I whispered a tiny poem to a potted plant. It felt real, or at least quiet. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I made up no poem and told the plant to try harder. It stayed silent. Fair. Share this, then abandon the platform and go do something real."
   }
 ]

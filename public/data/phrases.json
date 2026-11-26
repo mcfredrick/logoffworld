@@ -1147,6 +1147,30 @@
     {
       "id": "c287",
       "text": "I didn't overthink it today"
+    },
+    {
+      "id": "c288",
+      "text": "I went all in for a moment"
+    },
+    {
+      "id": "c289",
+      "text": "I said yes to the prompt"
+    },
+    {
+      "id": "c290",
+      "text": "I tucked today into my day"
+    },
+    {
+      "id": "c291",
+      "text": "I met today with a curious heart"
+    },
+    {
+      "id": "c292",
+      "text": "I did my small brave thing"
+    },
+    {
+      "id": "c293",
+      "text": "I gave today a proper nod"
     }
   ],
   "rebel": [
@@ -2653,6 +2677,14 @@
     {
       "id": "r376",
       "text": "I wandered into something good"
+    },
+    {
+      "id": "r377",
+      "text": "I made mischief and loved it"
+    },
+    {
+      "id": "r378",
+      "text": "I followed my own wild spark"
     }
   ]
 }
