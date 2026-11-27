@@ -1171,6 +1171,30 @@
     {
       "id": "c293",
       "text": "I gave today a proper nod"
+    },
+    {
+      "id": "c294",
+      "text": "I did today's thing, happily"
+    },
+    {
+      "id": "c295",
+      "text": "I put one foot forward today"
+    },
+    {
+      "id": "c296",
+      "text": "I finished today with a small smile"
+    },
+    {
+      "id": "c297",
+      "text": "I made space for today's small win"
+    },
+    {
+      "id": "c298",
+      "text": "I crossed today off, feeling lighter"
+    },
+    {
+      "id": "c299",
+      "text": "I tried today and that's enough"
     }
   ],
   "rebel": [
@@ -2685,6 +2709,18 @@
     {
       "id": "r378",
       "text": "I followed my own wild spark"
+    },
+    {
+      "id": "r379",
+      "text": "I wrote a happier script"
+    },
+    {
+      "id": "r380",
+      "text": "I said yes to myself"
+    },
+    {
+      "id": "r381",
+      "text": "I found my own delight"
     }
   ]
 }

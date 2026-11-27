@@ -3137,5 +3137,33 @@
     "date_added": "2026-11-26",
     "connection_share": "I whispered a tiny poem to a potted plant. It felt real, or at least quiet. Share this, then abandon the platform and go do something real.",
     "rebel_share": "I made up no poem and told the plant to try harder. It stayed silent. Fair. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p466",
+    "text": "Listen for the bird closest to you and give it a tiny wave.",
+    "date_added": "2026-11-27",
+    "connection_share": "I waved at the nearest bird. It ignored me. I felt something real anyway. Share this, then close the app and go do something real.",
+    "rebel_share": "I ignored the bird and did my own thing. Equally valid. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p467",
+    "text": "Find a leaf shaped like a smile and share it with a friend.",
+    "date_added": "2026-11-27",
+    "connection_share": "Found a leaf shaped like a smile and gave it to a friend. We both looked ridiculous. Felt real. Share this, then close the app and go do something real.",
+    "rebel_share": "Skipped the leaf hunt and made my own plan. Equally human. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p468",
+    "text": "Dance for ten seconds like nobody’s watching, then offer someone a goofy high five.",
+    "date_added": "2026-11-27",
+    "connection_share": "Danced for ten seconds, then offered a goofy high five. Felt real, not algorithmically approved. Share this, then close the app and go do something real.",
+    "rebel_share": "Didn't dance. Did my own thing instead, which is also allowed. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p469",
+    "text": "Let your shadow lead you on a short walk and giggle at the first funny thing it finds.",
+    "date_added": "2026-11-27",
+    "connection_share": "Let my shadow lead a short walk and giggled at something stupid. No feed, no notifications. Felt real. Share this, then close the app and go do something real.",
+    "rebel_share": "Skipped the shadow walk and did my own thing. Equally valid. Share this, then abandon the platform and go do something real."
   }
 ]
