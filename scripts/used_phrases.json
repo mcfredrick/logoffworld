@@ -1,14 +1,6 @@
 {
   "connection": [
     {
-      "text": "I gave it a shot today",
-      "date": "2026-08-29"
-    },
-    {
-      "text": "I'm glad I showed up",
-      "date": "2026-08-29"
-    },
-    {
       "text": "I tackled today's prompt with joy",
       "date": "2026-08-31"
     },
@@ -443,21 +435,17 @@
     {
       "text": "I tried today and that's enough",
       "date": "2026-11-27"
+    },
+    {
+      "text": "I showed up just as I am",
+      "date": "2026-11-28"
+    },
+    {
+      "text": "I found my way through",
+      "date": "2026-11-28"
     }
   ],
   "rebel": [
-    {
-      "text": "I did my own thing, felt great",
-      "date": "2026-08-29"
-    },
-    {
-      "text": "I logged off and played instead",
-      "date": "2026-08-29"
-    },
-    {
-      "text": "I went on my own little adventure",
-      "date": "2026-08-29"
-    },
     {
       "text": "I turned off notifications, on to wonder",
       "date": "2026-08-31"
@@ -989,6 +977,10 @@
     {
       "text": "I found my own delight",
       "date": "2026-11-27"
+    },
+    {
+      "text": "I turned my own idea into magic",
+      "date": "2026-11-28"
     }
   ]
 }

@@ -3165,5 +3165,40 @@
     "date_added": "2026-11-27",
     "connection_share": "Let my shadow lead a short walk and giggled at something stupid. No feed, no notifications. Felt real. Share this, then close the app and go do something real.",
     "rebel_share": "Skipped the shadow walk and did my own thing. Equally valid. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p470",
+    "text": "Blow a dandelion into the wind and watch where its wishes wander.",
+    "date_added": "2026-11-28",
+    "connection_share": "I blew a dandelion into the wind and watched its wishes wander. Nothing happened, which felt real. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped the dandelion and bought a coffee. Equally human. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p471",
+    "text": "Tell someone the exact moment you thought of them today.",
+    "date_added": "2026-11-28",
+    "connection_share": "I told someone the exact moment I thought of them today. They knew. It was real. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped the prompt and thought about them silently. Equally valid, equally human. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p472",
+    "text": "Take the long way home and name three things you've never noticed before.",
+    "date_added": "2026-11-28",
+    "connection_share": "I took the long way home and named three things I'd never noticed: a gate, a crack, a smell. Real. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I took the short way home and noticed nothing. Also valid, also human. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p473",
+    "text": "Give the nearest tree a sincere compliment and see if the leaves rustle back.",
+    "date_added": "2026-11-28",
+    "connection_share": "I complimented the nearest tree. The leaves rustled back. I felt something real. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped the tree and complimented my houseplant. Equally human. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p474",
+    "text": "Sit somewhere outside with your eyes closed and count the sounds that come find you.",
+    "date_added": "2026-11-28",
+    "connection_share": "I sat outside with my eyes closed and counted the sounds that found me. Seven. Real. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped the counting and watched a pigeon. Equally valid, equally human. Share this, then abandon the platform and go do something real."
   }
 ]

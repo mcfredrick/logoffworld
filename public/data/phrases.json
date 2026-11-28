@@ -1195,6 +1195,14 @@
     {
       "id": "c299",
       "text": "I tried today and that's enough"
+    },
+    {
+      "id": "c300",
+      "text": "I showed up just as I am"
+    },
+    {
+      "id": "c301",
+      "text": "I found my way through"
     }
   ],
   "rebel": [
@@ -2721,6 +2729,10 @@
     {
       "id": "r381",
       "text": "I found my own delight"
+    },
+    {
+      "id": "r382",
+      "text": "I turned my own idea into magic"
     }
   ]
 }
