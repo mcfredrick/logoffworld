@@ -1203,6 +1203,14 @@
     {
       "id": "c301",
       "text": "I found my way through"
+    },
+    {
+      "id": "c302",
+      "text": "I logged in, not out, today"
+    },
+    {
+      "id": "c303",
+      "text": "I kept it simple and showed up"
     }
   ],
   "rebel": [
@@ -2733,6 +2741,30 @@
     {
       "id": "r382",
       "text": "I turned my own idea into magic"
+    },
+    {
+      "id": "r383",
+      "text": "I made a detour into joy"
+    },
+    {
+      "id": "r384",
+      "text": "I wrote today's plan in laughter"
+    },
+    {
+      "id": "r385",
+      "text": "I invented a new kind of afternoon"
+    },
+    {
+      "id": "r386",
+      "text": "I trusted my wandering feet today"
+    },
+    {
+      "id": "r387",
+      "text": "I played instead of obeying today"
+    },
+    {
+      "id": "r388",
+      "text": "I made a little joyful rebellion"
     }
   ]
 }
