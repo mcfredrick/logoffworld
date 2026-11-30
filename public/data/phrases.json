@@ -1211,6 +1211,14 @@
     {
       "id": "c303",
       "text": "I kept it simple and showed up"
+    },
+    {
+      "id": "c304",
+      "text": "I pressed pause on the noise"
+    },
+    {
+      "id": "c305",
+      "text": "I ended the day lighter"
     }
   ],
   "rebel": [
@@ -2765,6 +2773,26 @@
     {
       "id": "r388",
       "text": "I made a little joyful rebellion"
+    },
+    {
+      "id": "r389",
+      "text": "I traded the prompt for a picnic"
+    },
+    {
+      "id": "r390",
+      "text": "I followed a whim and grinned"
+    },
+    {
+      "id": "r391",
+      "text": "I turned off the screen and danced"
+    },
+    {
+      "id": "r392",
+      "text": "I chose play over prompts"
+    },
+    {
+      "id": "r393",
+      "text": "I did my own thing, beautifully"
     }
   ]
 }

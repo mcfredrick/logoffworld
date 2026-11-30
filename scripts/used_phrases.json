@@ -1,26 +1,6 @@
 {
   "connection": [
     {
-      "text": "I tackled today's prompt with joy",
-      "date": "2026-08-31"
-    },
-    {
-      "text": "Showing up and feeling alive",
-      "date": "2026-08-31"
-    },
-    {
-      "text": "Today I dared to create",
-      "date": "2026-08-31"
-    },
-    {
-      "text": "I embraced the prompt wholeheartedly",
-      "date": "2026-08-31"
-    },
-    {
-      "text": "Small win, big feeling today",
-      "date": "2026-08-31"
-    },
-    {
       "text": "I showed up and feel proud",
       "date": "2026-09-01"
     },
@@ -451,29 +431,17 @@
     {
       "text": "I kept it simple and showed up",
       "date": "2026-11-29"
+    },
+    {
+      "text": "I pressed pause on the noise",
+      "date": "2026-11-30"
+    },
+    {
+      "text": "I ended the day lighter",
+      "date": "2026-11-30"
     }
   ],
   "rebel": [
-    {
-      "text": "I turned off notifications, on to wonder",
-      "date": "2026-08-31"
-    },
-    {
-      "text": "I made art nobody asked for",
-      "date": "2026-08-31"
-    },
-    {
-      "text": "I ditched the prompt, found my groove",
-      "date": "2026-08-31"
-    },
-    {
-      "text": "I played hooky from the algorithm",
-      "date": "2026-08-31"
-    },
-    {
-      "text": "I lived my life off-script today",
-      "date": "2026-08-31"
-    },
     {
       "text": "I did it my way naturally",
       "date": "2026-09-01"
@@ -1013,6 +981,26 @@
     {
       "text": "I made a little joyful rebellion",
       "date": "2026-11-29"
+    },
+    {
+      "text": "I traded the prompt for a picnic",
+      "date": "2026-11-30"
+    },
+    {
+      "text": "I followed a whim and grinned",
+      "date": "2026-11-30"
+    },
+    {
+      "text": "I turned off the screen and danced",
+      "date": "2026-11-30"
+    },
+    {
+      "text": "I chose play over prompts",
+      "date": "2026-11-30"
+    },
+    {
+      "text": "I did my own thing, beautifully",
+      "date": "2026-11-30"
     }
   ]
 }

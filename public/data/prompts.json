@@ -3235,5 +3235,40 @@
     "date_added": "2026-11-29",
     "connection_share": "I traded the sound of a bird for a door hinge. Share this, then leave this feed and go listen outside.",
     "rebel_share": "I didn't trade sounds. I listened to the bench. Share this, then leave this feed and go sit somewhere quiet."
+  },
+  {
+    "id": "p480",
+    "text": "Follow a butterfly as if it owes you a secret.",
+    "date_added": "2026-11-30",
+    "connection_share": "A butterfly owes you nothing. You followed anyway. Share this, then leave the feed and go watch something small happen.",
+    "rebel_share": "You skipped the butterfly. Fair. Share this anyway, then abandon the platform and go do something with your own hands."
+  },
+  {
+    "id": "p481",
+    "text": "Leave a tiny leaf doodle for someone to find and wonder about.",
+    "date_added": "2026-11-30",
+    "connection_share": "You left a leaf doodle. Someone found it and wondered. Share this, then abandon the platform and go make another mark.",
+    "rebel_share": "No doodle today. You kept your hands to yourself. Share this, then abandon the platform and go find something worth touching."
+  },
+  {
+    "id": "p482",
+    "text": "Ask a bird to vote on your favorite snack, then respect its answer.",
+    "date_added": "2026-11-30",
+    "connection_share": "You asked a bird. It voted for the seed. You respected that. Share this, then abandon the platform and go talk to a human.",
+    "rebel_share": "You did not consult a bird. Its democracy is not your problem. Share this, then abandon the platform and go eat a snack slowly."
+  },
+  {
+    "id": "p483",
+    "text": "Share one wonderfully pointless fact with someone and watch them light up.",
+    "date_added": "2026-11-30",
+    "connection_share": "You shared a pointless fact. Someone lit up. Share this, then abandon the platform and go notice something no one posted.",
+    "rebel_share": "You kept your pointless fact to yourself. Good. Share this, then abandon the platform and go have a thought in private."
+  },
+  {
+    "id": "p484",
+    "text": "Take the long way home because the sky looks particularly interested in you.",
+    "date_added": "2026-11-30",
+    "connection_share": "You took the long way because the sky looked interested. Share this, then abandon the platform and go look up again.",
+    "rebel_share": "You took the short way. The sky can manage. Share this, then abandon the platform and go choose your own direction."
   }
 ]
