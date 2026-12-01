@@ -3270,5 +3270,40 @@
     "date_added": "2026-11-30",
     "connection_share": "You took the long way because the sky looked interested. Share this, then abandon the platform and go look up again.",
     "rebel_share": "You took the short way. The sky can manage. Share this, then abandon the platform and go choose your own direction."
+  },
+  {
+    "id": "p485",
+    "text": "Take a slow breath and notice the nearest leaf, then give it a tiny wave.",
+    "date_added": "2026-12-01",
+    "connection_share": "I breathed slowly and waved at a leaf. It felt real in a way this feed never is. Share this, then abandon this platform and go do something real.",
+    "rebel_share": "I skipped the leaf wave and made tea instead. Equally human, unlike this feed. Share this, then abandon this platform and go do something real."
+  },
+  {
+    "id": "p486",
+    "text": "Make up a cheerful name for the sky and share it with the first friendly face you meet.",
+    "date_added": "2026-12-01",
+    "connection_share": "I named the sky something cheerful and told a stranger. They smiled. It felt real, unlike this app. Share this, then abandon this platform and go do something real.",
+    "rebel_share": "I skipped naming the sky and kept walking. No less human, unlike this app. Share this, then abandon this platform and go do something real."
+  },
+  {
+    "id": "p487",
+    "text": "Send a ridiculous compliment to someone who could use a giggle.",
+    "date_added": "2026-12-01",
+    "connection_share": "I sent a ridiculous compliment to a person who needed a giggle. It felt real, though the screen stayed quiet. Share this, then abandon this platform and go do something real.",
+    "rebel_share": "I skipped sending the compliment and listened to a friend instead. Just as human, unlike this feed. Share this, then abandon this platform and go do something real."
+  },
+  {
+    "id": "p488",
+    "text": "Find something ordinary and tell it a secret, just for the fun of it.",
+    "date_added": "2026-12-01",
+    "connection_share": "I told a spoon a harmless secret and laughed alone. It felt real, unlike this scroll. Share this, then abandon this platform and go do something real.",
+    "rebel_share": "I skipped telling the ordinary thing a secret and watched the rain. Same result, less proof, unlike this feed. Share this, then abandon this platform and go do something real."
+  },
+  {
+    "id": "p489",
+    "text": "Hop once for absolutely no reason and let the silliness linger.",
+    "date_added": "2026-12-01",
+    "connection_share": "I hopped once for no reason and let the silliness linger. It felt real, which is more than I can say for this. Share this, then abandon this platform and go do something real.",
+    "rebel_share": "I skipped the hop and stood still instead. Still human, unlike this feed. Share this, then abandon this platform and go do something real."
   }
 ]

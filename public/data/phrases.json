@@ -1219,6 +1219,26 @@
     {
       "id": "c305",
       "text": "I ended the day lighter"
+    },
+    {
+      "id": "c306",
+      "text": "I showed up for the small stuff"
+    },
+    {
+      "id": "c307",
+      "text": "I took the scenic route today"
+    },
+    {
+      "id": "c308",
+      "text": "I made it to the other side"
+    },
+    {
+      "id": "c309",
+      "text": "I put myself on the page"
+    },
+    {
+      "id": "c310",
+      "text": "I turned up for myself"
     }
   ],
   "rebel": [
@@ -2793,6 +2813,26 @@
     {
       "id": "r393",
       "text": "I did my own thing, beautifully"
+    },
+    {
+      "id": "r394",
+      "text": "I danced past the prompt entirely"
+    },
+    {
+      "id": "r395",
+      "text": "I chose a wild little detour"
+    },
+    {
+      "id": "r396",
+      "text": "I followed my own happy hunch"
+    },
+    {
+      "id": "r397",
+      "text": "I wrote today in my own colors"
+    },
+    {
+      "id": "r398",
+      "text": "I turned my own joy up loud"
     }
   ]
 }

@@ -1,10 +1,6 @@
 {
   "connection": [
     {
-      "text": "I showed up and feel proud",
-      "date": "2026-09-01"
-    },
-    {
       "text": "I played along nicely today",
       "date": "2026-09-07"
     },
@@ -439,17 +435,29 @@
     {
       "text": "I ended the day lighter",
       "date": "2026-11-30"
+    },
+    {
+      "text": "I showed up for the small stuff",
+      "date": "2026-12-01"
+    },
+    {
+      "text": "I took the scenic route today",
+      "date": "2026-12-01"
+    },
+    {
+      "text": "I made it to the other side",
+      "date": "2026-12-01"
+    },
+    {
+      "text": "I put myself on the page",
+      "date": "2026-12-01"
+    },
+    {
+      "text": "I turned up for myself",
+      "date": "2026-12-01"
     }
   ],
   "rebel": [
-    {
-      "text": "I did it my way naturally",
-      "date": "2026-09-01"
-    },
-    {
-      "text": "I embraced beautiful chaos",
-      "date": "2026-09-01"
-    },
     {
       "text": "I colored outside the lines",
       "date": "2026-09-07"
@@ -1001,6 +1009,26 @@
     {
       "text": "I did my own thing, beautifully",
       "date": "2026-11-30"
+    },
+    {
+      "text": "I danced past the prompt entirely",
+      "date": "2026-12-01"
+    },
+    {
+      "text": "I chose a wild little detour",
+      "date": "2026-12-01"
+    },
+    {
+      "text": "I followed my own happy hunch",
+      "date": "2026-12-01"
+    },
+    {
+      "text": "I wrote today in my own colors",
+      "date": "2026-12-01"
+    },
+    {
+      "text": "I turned my own joy up loud",
+      "date": "2026-12-01"
     }
   ]
 }
