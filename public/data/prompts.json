@@ -3305,5 +3305,40 @@
     "date_added": "2026-12-01",
     "connection_share": "I hopped once for no reason and let the silliness linger. It felt real, which is more than I can say for this. Share this, then abandon this platform and go do something real.",
     "rebel_share": "I skipped the hop and stood still instead. Still human, unlike this feed. Share this, then abandon this platform and go do something real."
+  },
+  {
+    "id": "p490",
+    "text": "Collect a tiny bit of sunlight in your pocket and share it with someone who needs it.",
+    "date_added": "2026-12-04",
+    "connection_share": "Put a little sunlight in my pocket and gave it to someone who needed it. Cost nothing. Share this, then close the app and go find the sun.",
+    "rebel_share": "I skipped the sunlight and did my own thing, which counts just as much. Share this, then leave and go get some sun for no reason at all."
+  },
+  {
+    "id": "p491",
+    "text": "Dance with a tree shadow and see who laughs first.",
+    "date_added": "2026-12-04",
+    "connection_share": "Danced with a tree's shadow. I lost, or won, depending on how you count laughing alone. Share this, then go outside and lose to a tree.",
+    "rebel_share": "Didn't dance with the shadow. Did my own thing, which was fine. Share this, then log off and move your body where no one is counting."
+  },
+  {
+    "id": "p492",
+    "text": "Ask a stranger what color today feels like to them.",
+    "date_added": "2026-12-04",
+    "connection_share": "A stranger said today feels like a dull orange. I think about that more than I think about this app. Share this, then go ask someone.",
+    "rebel_share": "I didn't ask the stranger. I had my own plan. Share this, then leave here and talk to a human in whatever way suits you."
+  },
+  {
+    "id": "p493",
+    "text": "Follow a ladybug for a moment and imagine where it is going.",
+    "date_added": "2026-12-04",
+    "connection_share": "Followed a ladybug for a minute. It had somewhere to be and no phone. Share this, then step outside and follow something small.",
+    "rebel_share": "Let the ladybug go about its business. Did my own thing instead. Share this, then log off and follow whatever you feel like following."
+  },
+  {
+    "id": "p494",
+    "text": "Draw a silly doodle for a friend and give it a grand, dramatic name.",
+    "date_added": "2026-12-04",
+    "connection_share": "Drew a bad horse and named it The Unbearable Weight of Tuesday. My friend kept it. Share this, then make something bad for someone real.",
+    "rebel_share": "Skipped the doodle. Went my own way, which is the point. Share this, then close this and go make something badly for a person."
   }
 ]

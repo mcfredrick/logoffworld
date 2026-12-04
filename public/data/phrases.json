@@ -1239,6 +1239,22 @@
     {
       "id": "c310",
       "text": "I turned up for myself"
+    },
+    {
+      "id": "c311",
+      "text": "I showed up, and I'm still here"
+    },
+    {
+      "id": "c312",
+      "text": "I finished my tiny adventure"
+    },
+    {
+      "id": "c313",
+      "text": "I took my little step forward"
+    },
+    {
+      "id": "c314",
+      "text": "I met today halfway"
     }
   ],
   "rebel": [
@@ -2833,6 +2849,22 @@
     {
       "id": "r398",
       "text": "I turned my own joy up loud"
+    },
+    {
+      "id": "r399",
+      "text": "I let curiosity choose my afternoon"
+    },
+    {
+      "id": "r400",
+      "text": "I built a tiny joy from scratch"
+    },
+    {
+      "id": "r401",
+      "text": "I made today my kind of beautiful"
+    },
+    {
+      "id": "r402",
+      "text": "I went where the fun was"
     }
   ]
 }
