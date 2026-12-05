@@ -1255,6 +1255,14 @@
     {
       "id": "c314",
       "text": "I met today halfway"
+    },
+    {
+      "id": "c315",
+      "text": "I took a tiny brave step"
+    },
+    {
+      "id": "c316",
+      "text": "I finished with a little more peace"
     }
   ],
   "rebel": [
@@ -2865,6 +2873,22 @@
     {
       "id": "r402",
       "text": "I went where the fun was"
+    },
+    {
+      "id": "r403",
+      "text": "I danced instead of writing"
+    },
+    {
+      "id": "r404",
+      "text": "I followed my own curiosity"
+    },
+    {
+      "id": "r405",
+      "text": "I built a tiny world today"
+    },
+    {
+      "id": "r406",
+      "text": "I said yes to wandering"
     }
   ]
 }
