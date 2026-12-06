@@ -3375,5 +3375,26 @@
     "date_added": "2026-12-05",
     "connection_share": "I told a tree it looked nice. I meant it more than most posts. Share this, then abandon the platform and go do something real.",
     "rebel_share": "I skipped the tree and said nothing to anyone. Still better than commenting. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p500",
+    "text": "Make up a tiny song about your snack and hum it to a friend.",
+    "date_added": "2026-12-06",
+    "connection_share": "I made up a song about a pear. My roommate hummed it back for three days. Share this, then close this app and go make something small with someone nearby.",
+    "rebel_share": "I skipped the song and ate the snack in silence, standing up. Share this, then close this app and go stand somewhere with food."
+  },
+  {
+    "id": "p501",
+    "text": "Ask someone what their favorite childhood tree was.",
+    "date_added": "2026-12-06",
+    "connection_share": "My neighbor's was a sycamore that got cut down in 1994. She still seemed a little annoyed. Share this, then close the app and ask a real person something.",
+    "rebel_share": "I skipped the question and went outside to find a tree I liked instead. Share this, then close the app and go find one."
+  },
+  {
+    "id": "p502",
+    "text": "Dance like nobody’s watching, preferably near a patch of grass.",
+    "date_added": "2026-12-06",
+    "connection_share": "I danced badly near some grass. A dog watched and seemed fine with it. Share this, then close the app and be seen by something that isn't a phone.",
+    "rebel_share": "I skipped the dancing and just sat in the grass for a while. Share this, then close the app and go sit somewhere."
   }
 ]

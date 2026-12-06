@@ -1263,6 +1263,10 @@
     {
       "id": "c316",
       "text": "I finished with a little more peace"
+    },
+    {
+      "id": "c317",
+      "text": "I showed up, even if messy"
     }
   ],
   "rebel": [
@@ -2889,6 +2893,18 @@
     {
       "id": "r406",
       "text": "I said yes to wandering"
+    },
+    {
+      "id": "r407",
+      "text": "I ignored the prompt and made something fun"
+    },
+    {
+      "id": "r408",
+      "text": "I trusted my gut and it delivered"
+    },
+    {
+      "id": "r409",
+      "text": "I made up my own rules and won"
     }
   ]
 }
