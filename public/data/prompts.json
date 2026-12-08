@@ -3396,5 +3396,33 @@
     "date_added": "2026-12-06",
     "connection_share": "I danced badly near some grass. A dog watched and seemed fine with it. Share this, then close the app and be seen by something that isn't a phone.",
     "rebel_share": "I skipped the dancing and just sat in the grass for a while. Share this, then close the app and go sit somewhere."
+  },
+  {
+    "id": "p503",
+    "text": "Greet the first bird you notice and give it a tiny, imaginary hat.",
+    "date_added": "2026-12-08",
+    "connection_share": "I greeted the first bird I noticed and gave it a tiny imaginary hat. The platform can stay closed. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped the prompt. I went out, found my own bird, gave it a tiny imaginary hat. The platform can stay closed. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p504",
+    "text": "Offer a genuine compliment to someone while they are watering a plant.",
+    "date_added": "2026-12-08",
+    "connection_share": "I offered a genuine compliment to someone while they were watering a plant. The platform can stay closed. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped the prompt. I went to someone watering a plant and offered a genuine compliment. Platforms can wait. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p505",
+    "text": "Stare at a tree for ten seconds and notice one tiny movement you didn't see before.",
+    "date_added": "2026-12-08",
+    "connection_share": "I stared at a tree for ten seconds and noticed one tiny movement I didn't see before. Platforms can wait. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped the prompt. I went to a tree and noticed one tiny movement. Platforms can wait. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p506",
+    "text": "Find a puddle after the rain and ask the sky what story it is telling.",
+    "date_added": "2026-12-08",
+    "connection_share": "I found a puddle after the rain and asked the sky what story it was telling. The platform can stay closed. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped the prompt. I found a puddle after the rain and asked the sky why it was quiet. Share this, then abandon the platform and go do something real."
   }
 ]

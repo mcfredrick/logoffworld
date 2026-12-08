@@ -1267,6 +1267,14 @@
     {
       "id": "c317",
       "text": "I showed up, even if messy"
+    },
+    {
+      "id": "c318",
+      "text": "I showed up and did the thing"
+    },
+    {
+      "id": "c319",
+      "text": "I took on today's challenge"
     }
   ],
   "rebel": [
@@ -2905,6 +2913,10 @@
     {
       "id": "r409",
       "text": "I made up my own rules and won"
+    },
+    {
+      "id": "r410",
+      "text": "I found my own way and cheered"
     }
   ]
 }

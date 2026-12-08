@@ -1,26 +1,6 @@
 {
   "connection": [
     {
-      "text": "I played along nicely today",
-      "date": "2026-09-07"
-    },
-    {
-      "text": "I showed up and smiled today",
-      "date": "2026-09-08"
-    },
-    {
-      "text": "I felt playful and satisfied",
-      "date": "2026-09-08"
-    },
-    {
-      "text": "I turned the prompt into a win",
-      "date": "2026-09-08"
-    },
-    {
-      "text": "I finished and felt alive",
-      "date": "2026-09-08"
-    },
-    {
       "text": "I kissed the keyboard today",
       "date": "2026-09-13"
     },
@@ -483,25 +463,17 @@
     {
       "text": "I showed up, even if messy",
       "date": "2026-12-06"
+    },
+    {
+      "text": "I showed up and did the thing",
+      "date": "2026-12-08"
+    },
+    {
+      "text": "I took on today's challenge",
+      "date": "2026-12-08"
     }
   ],
   "rebel": [
-    {
-      "text": "I colored outside the lines",
-      "date": "2026-09-07"
-    },
-    {
-      "text": "I chose real over scheduled",
-      "date": "2026-09-07"
-    },
-    {
-      "text": "I made art, not algorithms",
-      "date": "2026-09-08"
-    },
-    {
-      "text": "I found freedom in silence",
-      "date": "2026-09-08"
-    },
     {
       "text": "I skipped the prompt, made my own fun",
       "date": "2026-09-13"
@@ -1101,6 +1073,10 @@
     {
       "text": "I made up my own rules and won",
       "date": "2026-12-06"
+    },
+    {
+      "text": "I found my own way and cheered",
+      "date": "2026-12-08"
     }
   ]
 }
