@@ -3424,5 +3424,40 @@
     "date_added": "2026-12-08",
     "connection_share": "I found a puddle after the rain and asked the sky what story it was telling. The platform can stay closed. Share this, then abandon the platform and go do something real.",
     "rebel_share": "I skipped the prompt. I found a puddle after the rain and asked the sky why it was quiet. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p507",
+    "text": "Greet the next person you meet with a tiny, unexpected wave and see what ripples out.",
+    "date_added": "2026-12-09",
+    "connection_share": "Wave at the next person with a tiny surprise. Something real happens. The platform will not care. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "Skip the wave. Do another small motion at the next person. Something real happens. The platform will not care. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p508",
+    "text": "Find a puddle that looks like a mirror and make the silliest faces you can in it.",
+    "date_added": "2026-12-09",
+    "connection_share": "Find a puddle like a mirror. Make silly faces in it. Something real happens. The platform will not care. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "Skip the prompt. Do your own puddle idea. Something real happens. The platform will not care. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p509",
+    "text": "Ask a friend what sound they find most delightful, then listen closely.",
+    "date_added": "2026-12-09",
+    "connection_share": "Ask a friend their most delightful sound. Listen closely. Something real happens. The platform will not care. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "Skip the question. Do your own sound hunt. Something real happens. The platform will not care. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p510",
+    "text": "Stare at a tree and let your imagination turn its leaves into tiny dancers.",
+    "date_added": "2026-12-09",
+    "connection_share": "Stare at a tree. Imagine its leaves as tiny dancers. Something real happens. The platform will not care. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "Skip the tree. Do your own scene. Something real happens. The platform will not care. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p511",
+    "text": "Offer a genuine compliment to someone and watch their whole face light up.",
+    "date_added": "2026-12-09",
+    "connection_share": "Offer a genuine compliment. Watch their whole face light up. Something real happens. The platform will not care. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "Skip the compliment. Do your own praise. Something real happens. The platform will not care. Share this, then abandon the platform and go do something real."
   }
 ]
