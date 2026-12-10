@@ -3459,5 +3459,40 @@
     "date_added": "2026-12-09",
     "connection_share": "Offer a genuine compliment. Watch their whole face light up. Something real happens. The platform will not care. Share this, then abandon the platform and go do something real.",
     "rebel_share": "Skip the compliment. Do your own praise. Something real happens. The platform will not care. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p512",
+    "text": "Stomp through a puddle and see where the splash takes you.",
+    "date_added": "2026-12-10",
+    "connection_share": "I stomped through a puddle and followed the splash. It was more real than a scroll. The feed can wait. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped the puddle prompt and stepped into the street instead. The concrete was enough. The feed can wait. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p513",
+    "text": "Greet the next person you see with a silly face.",
+    "date_added": "2026-12-10",
+    "connection_share": "I greeted the next person I saw with a silly face. It was more real than a like. The feed can wait. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped the silly face greeting and just nodded at the next person. Nodding counts. The feed can wait. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p514",
+    "text": "Sit under a tree and let the wind tell you a joke.",
+    "date_added": "2026-12-10",
+    "connection_share": "I sat under a tree and let the wind tell me a joke. It did not land, but the sitting did. The feed can wait. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped the tree and sat on a bench instead. The wind made the same joke without me. The feed can wait. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p515",
+    "text": "Offer a flower to someone just because.",
+    "date_added": "2026-12-10",
+    "connection_share": "I offered a flower to someone just because. The reason was only that the flower was there. The feed can wait. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped the flower and bought a coffee instead. The coffee was not a flower. The feed can wait. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p516",
+    "text": "Follow the sound of laughter until you find its source.",
+    "date_added": "2026-12-10",
+    "connection_share": "I followed the sound of laughter until I found its source. It was a small room and a real laugh. The feed can wait. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped the laughter hunt and followed a dog instead. The dog was the source. The feed can wait. Share this, then abandon the platform and go do something real."
   }
 ]
