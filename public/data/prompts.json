@@ -3494,5 +3494,40 @@
     "date_added": "2026-12-10",
     "connection_share": "I followed the sound of laughter until I found its source. It was a small room and a real laugh. The feed can wait. Share this, then abandon the platform and go do something real.",
     "rebel_share": "I skipped the laughter hunt and followed a dog instead. The dog was the source. The feed can wait. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p517",
+    "text": "Greet the next bird you see as if it were an old friend returning home.",
+    "date_added": "2026-12-11",
+    "connection_share": "You greeted the next bird like an old friend returning home. It felt a little too real for a feed. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "You skipped the bird greeting and went to the park instead. The birds did not care about your prompt. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p518",
+    "text": "Find a patch of sunlight and sit in it just long enough to notice the whole world breathing.",
+    "date_added": "2026-12-11",
+    "connection_share": "You sat in a patch of sunlight long enough to notice the world breathing. That felt more real than a timeline. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "You did not find sunlight. You stood under a streetlamp and watched traffic. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p519",
+    "text": "Ask a friend what their favorite silly sound is and listen with a grin.",
+    "date_added": "2026-12-11",
+    "connection_share": "You asked a friend what their favorite silly sound is and listened with a grin. Sounds matter more than status. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "You did not ask anyone. You made your own silly sound and grinned at no one. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p520",
+    "text": "Follow the smell of rain to wherever it leads, even if you have to wander.",
+    "date_added": "2026-12-11",
+    "connection_share": "You followed the smell of rain and wandered where it led. Rain does not check your feed. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "You did not follow rain. You followed a dog instead. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p521",
+    "text": "Do a tiny happy dance for no reason at all in the middle of a sunny street.",
+    "date_added": "2026-12-11",
+    "connection_share": "You did a tiny happy dance for no reason in the middle of a sunny street. Nobody liked it. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "You did not dance. You stood still and watched the street. Share this, then abandon the platform and go do something real."
   }
 ]

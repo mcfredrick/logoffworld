@@ -1327,6 +1327,14 @@
     {
       "id": "c332",
       "text": "I was present for today, and I logged off"
+    },
+    {
+      "id": "c333",
+      "text": "I finished today's little challenge"
+    },
+    {
+      "id": "c334",
+      "text": "I completed today's prompt, yes I did"
     }
   ],
   "rebel": [
@@ -3029,6 +3037,26 @@
     {
       "id": "r425",
       "text": "I built my own adventure independently"
+    },
+    {
+      "id": "r426",
+      "text": "I taught myself something new today"
+    },
+    {
+      "id": "r427",
+      "text": "I took a scenic route through my day"
+    },
+    {
+      "id": "r428",
+      "text": "I chased curiosity and caught wonder"
+    },
+    {
+      "id": "r429",
+      "text": "I followed my own spark wherever it led"
+    },
+    {
+      "id": "r430",
+      "text": "I invented a little rebellion and smiled"
     }
   ]
 }
