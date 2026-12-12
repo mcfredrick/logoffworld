@@ -3529,5 +3529,33 @@
     "date_added": "2026-12-11",
     "connection_share": "You did a tiny happy dance for no reason in the middle of a sunny street. Nobody liked it. Share this, then abandon the platform and go do something real.",
     "rebel_share": "You did not dance. You stood still and watched the street. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p522",
+    "text": "Follow the sound of a child's delighted squeal and go see what makes them squeal.",
+    "date_added": "2026-12-12",
+    "connection_share": "I followed a child's delighted squeal and went to see what made it. The feed cannot do that. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped the squeal. I went outside and made my own sounds. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p523",
+    "text": "Lie in the grass and name three things you can feel, hear, and smell.",
+    "date_added": "2026-12-12",
+    "connection_share": "Lying in the grass, I named three things I could feel, hear, and smell. That is more than the feed offers. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I did not lie in the grass. I sat inside and named three things in my room. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p524",
+    "text": "Find a kind word someone said and let it be your afternoon gift.",
+    "date_added": "2026-12-12",
+    "connection_share": "I found a kind word someone said and kept it for my afternoon. Kindness does not need a timeline. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped that. I wrote kind words for people I passed and let them keep them. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p525",
+    "text": "Clap for a bird and then clap for someone else who makes the world softer.",
+    "date_added": "2026-12-12",
+    "connection_share": "I clapped for a bird, then for someone who makes the world softer. Two claps, no feed. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped that. I clapped for a passing car and then for the person watering the plants. Share this, then abandon the platform and go do something real."
   }
 ]

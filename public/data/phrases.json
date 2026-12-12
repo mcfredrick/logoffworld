@@ -1335,6 +1335,22 @@
     {
       "id": "c334",
       "text": "I completed today's prompt, yes I did"
+    },
+    {
+      "id": "c335",
+      "text": "I gave it a go and said yes"
+    },
+    {
+      "id": "c336",
+      "text": "I showed up, played along, and called it"
+    },
+    {
+      "id": "c337",
+      "text": "I took my shot today, and it was fun"
+    },
+    {
+      "id": "c338",
+      "text": "I met the mark today with a grin"
     }
   ],
   "rebel": [
@@ -3057,6 +3073,14 @@
     {
       "id": "r430",
       "text": "I invented a little rebellion and smiled"
+    },
+    {
+      "id": "r431",
+      "text": "I invented my own fun"
+    },
+    {
+      "id": "r432",
+      "text": "I took my own sweet path"
     }
   ]
 }
