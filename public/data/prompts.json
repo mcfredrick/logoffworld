@@ -3557,5 +3557,40 @@
     "date_added": "2026-12-12",
     "connection_share": "I clapped for a bird, then for someone who makes the world softer. Two claps, no feed. Share this, then abandon the platform and go do something real.",
     "rebel_share": "I skipped that. I clapped for a passing car and then for the person watering the plants. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p526",
+    "text": "Greet the first person you pass on the street with a cheerful hello and a smile",
+    "date_added": "2026-12-13",
+    "connection_share": "I greeted the first person I passed with a cheerful hello and a smile. It felt real. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I did not greet anyone. I went to the bakery and bought a loaf. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p527",
+    "text": "Follow a butterfly until you lose sight of it, then smile at the trail it left",
+    "date_added": "2026-12-13",
+    "connection_share": "I followed a butterfly until I lost sight of it, then smiled at the trail it left. It felt real. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I did not follow a butterfly. I watched a ceiling fan instead. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p528",
+    "text": "Invite someone to share a silly secret while you both watch the clouds drift by",
+    "date_added": "2026-12-13",
+    "connection_share": "I invited someone to share a silly secret while we watched the clouds drift by. It felt real. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I did not invite anyone. I looked at the sky alone and thought about lunch. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p529",
+    "text": "Collect five interesting leaves, then swap one with a neighbor just to see their face",
+    "date_added": "2026-12-13",
+    "connection_share": "I collected five interesting leaves and swapped one with a neighbor just to see their face. It felt real. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I did not collect leaves. I rearranged the couch instead. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p530",
+    "text": "Dance with the wind for one minute and thank it for the whirl",
+    "date_added": "2026-12-13",
+    "connection_share": "I danced with the wind for one minute and thanked it for the whirl. It felt real. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I did not dance with the wind. I opened the window instead. Share this, then abandon the platform and go do something real."
   }
 ]

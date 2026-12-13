@@ -1,10 +1,6 @@
 {
   "connection": [
     {
-      "text": "I kissed the keyboard today",
-      "date": "2026-09-13"
-    },
-    {
       "text": "I tackled the daily fun",
       "date": "2026-09-16"
     },
@@ -547,25 +543,25 @@
     {
       "text": "I met the mark today with a grin",
       "date": "2026-12-12"
+    },
+    {
+      "text": "I played the day and won today",
+      "date": "2026-12-13"
+    },
+    {
+      "text": "I stepped in and I stayed",
+      "date": "2026-12-13"
+    },
+    {
+      "text": "I showed up, even when it felt tricky",
+      "date": "2026-12-13"
+    },
+    {
+      "text": "I completed the day with a smile",
+      "date": "2026-12-13"
     }
   ],
   "rebel": [
-    {
-      "text": "I skipped the prompt, made my own fun",
-      "date": "2026-09-13"
-    },
-    {
-      "text": "I turned off trends, on my vibe",
-      "date": "2026-09-13"
-    },
-    {
-      "text": "I celebrated my unique spark today",
-      "date": "2026-09-13"
-    },
-    {
-      "text": "I said no to the prompt, yes to me",
-      "date": "2026-09-13"
-    },
     {
       "text": "I played by my own rules",
       "date": "2026-09-16"
@@ -1241,6 +1237,14 @@
     {
       "text": "I took my own sweet path",
       "date": "2026-12-12"
+    },
+    {
+      "text": "I skipped the prompt, thrived anyway",
+      "date": "2026-12-13"
+    },
+    {
+      "text": "I chose my own engagement",
+      "date": "2026-12-13"
     }
   ]
 }

@@ -1351,6 +1351,22 @@
     {
       "id": "c338",
       "text": "I met the mark today with a grin"
+    },
+    {
+      "id": "c339",
+      "text": "I played the day and won today"
+    },
+    {
+      "id": "c340",
+      "text": "I stepped in and I stayed"
+    },
+    {
+      "id": "c341",
+      "text": "I showed up, even when it felt tricky"
+    },
+    {
+      "id": "c342",
+      "text": "I completed the day with a smile"
     }
   ],
   "rebel": [
@@ -3081,6 +3097,14 @@
     {
       "id": "r432",
       "text": "I took my own sweet path"
+    },
+    {
+      "id": "r433",
+      "text": "I skipped the prompt, thrived anyway"
+    },
+    {
+      "id": "r434",
+      "text": "I chose my own engagement"
     }
   ]
 }
