@@ -559,6 +559,14 @@
     {
       "text": "I completed the day with a smile",
       "date": "2026-12-13"
+    },
+    {
+      "text": "I was on it today",
+      "date": "2026-12-14"
+    },
+    {
+      "text": "I came through today",
+      "date": "2026-12-14"
     }
   ],
   "rebel": [
@@ -1245,6 +1253,18 @@
     {
       "text": "I chose my own engagement",
       "date": "2026-12-13"
+    },
+    {
+      "text": "I improvised my own joy today",
+      "date": "2026-12-14"
+    },
+    {
+      "text": "I invented a better today",
+      "date": "2026-12-14"
+    },
+    {
+      "text": "I made magic without permission",
+      "date": "2026-12-14"
     }
   ]
 }

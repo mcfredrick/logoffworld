@@ -3592,5 +3592,26 @@
     "date_added": "2026-12-13",
     "connection_share": "I danced with the wind for one minute and thanked it for the whirl. It felt real. Share this, then abandon the platform and go do something real.",
     "rebel_share": "I did not dance with the wind. I opened the window instead. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p531",
+    "text": "Follow a butterfly until you forget where you were going.",
+    "date_added": "2026-12-14",
+    "connection_share": "I followed a butterfly until I forgot where I was going. Something settled. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped the butterfly. A moth crossed my path. I forgot where I was going. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p532",
+    "text": "Lie in the grass and see how many different shadows dance above you.",
+    "date_added": "2026-12-14",
+    "connection_share": "I lay in the grass and watched the shadows above me. They moved as I watched. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I sat under a tree. The grass stayed empty. I watched the light move. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p533",
+    "text": "Invite a stranger to share the silliest thing they see on the way.",
+    "date_added": "2026-12-14",
+    "connection_share": "I asked a stranger what was silliest on the way. They said a man wrestling a cloud. I laughed. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I passed someone. They pointed at a dog wearing a hat. I did not ask. Share this, then abandon the platform and go do something real."
   }
 ]
