@@ -1,10 +1,6 @@
 {
   "connection": [
     {
-      "text": "I tackled the daily fun",
-      "date": "2026-09-16"
-    },
-    {
       "text": "I made time for today",
       "date": "2026-09-18"
     },
@@ -567,13 +563,29 @@
     {
       "text": "I came through today",
       "date": "2026-12-14"
+    },
+    {
+      "text": "Present and accounted for today",
+      "date": "2026-12-17"
+    },
+    {
+      "text": "Another day, another small win",
+      "date": "2026-12-17"
+    },
+    {
+      "text": "I kept my date with today",
+      "date": "2026-12-17"
+    },
+    {
+      "text": "I gave it my little all",
+      "date": "2026-12-17"
+    },
+    {
+      "text": "Me, myself, and I showed up",
+      "date": "2026-12-17"
     }
   ],
   "rebel": [
-    {
-      "text": "I played by my own rules",
-      "date": "2026-09-16"
-    },
     {
       "text": "I wrote my own rules and laughed",
       "date": "2026-09-18"
@@ -1265,6 +1277,34 @@
     {
       "text": "I made magic without permission",
       "date": "2026-12-14"
+    },
+    {
+      "text": "The prompt can wait, I couldn't",
+      "date": "2026-12-17"
+    },
+    {
+      "text": "I wandered somewhere no prompt goes",
+      "date": "2026-12-17"
+    },
+    {
+      "text": "My curiosity wrote today's story",
+      "date": "2026-12-17"
+    },
+    {
+      "text": "Skipping the prompt, finding the fun",
+      "date": "2026-12-17"
+    },
+    {
+      "text": "My detour became the destination",
+      "date": "2026-12-17"
+    },
+    {
+      "text": "I traded the plan for wonder",
+      "date": "2026-12-17"
+    },
+    {
+      "text": "Today's agenda: whatever I wanted",
+      "date": "2026-12-17"
     }
   ]
 }
