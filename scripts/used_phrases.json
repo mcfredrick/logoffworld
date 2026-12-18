@@ -1,18 +1,6 @@
 {
   "connection": [
     {
-      "text": "I made time for today",
-      "date": "2026-09-18"
-    },
-    {
-      "text": "I showed up, brain and all",
-      "date": "2026-09-18"
-    },
-    {
-      "text": "I made today count",
-      "date": "2026-09-18"
-    },
-    {
       "text": "I checked in with myself today",
       "date": "2026-09-19"
     },
@@ -583,33 +571,29 @@
     {
       "text": "Me, myself, and I showed up",
       "date": "2026-12-17"
+    },
+    {
+      "text": "Count me in for today",
+      "date": "2026-12-18"
+    },
+    {
+      "text": "Today, I said yes",
+      "date": "2026-12-18"
+    },
+    {
+      "text": "Prompt accepted, mission complete",
+      "date": "2026-12-18"
+    },
+    {
+      "text": "Check me off as done",
+      "date": "2026-12-18"
+    },
+    {
+      "text": "Today counts, because I showed up",
+      "date": "2026-12-18"
     }
   ],
   "rebel": [
-    {
-      "text": "I wrote my own rules and laughed",
-      "date": "2026-09-18"
-    },
-    {
-      "text": "I played hooky with my imagination",
-      "date": "2026-09-18"
-    },
-    {
-      "text": "I made my own fun, no prompt needed",
-      "date": "2026-09-18"
-    },
-    {
-      "text": "I listened to my own inner voice",
-      "date": "2026-09-18"
-    },
-    {
-      "text": "I wandered where the day took me",
-      "date": "2026-09-18"
-    },
-    {
-      "text": "I celebrated my own little rebellion",
-      "date": "2026-09-18"
-    },
     {
       "text": "I chased my own curiosity instead",
       "date": "2026-09-19"
@@ -1305,6 +1289,22 @@
     {
       "text": "Today's agenda: whatever I wanted",
       "date": "2026-12-17"
+    },
+    {
+      "text": "I wandered where my wonder wanted",
+      "date": "2026-12-18"
+    },
+    {
+      "text": "I wrote today's story myself",
+      "date": "2026-12-18"
+    },
+    {
+      "text": "I ran the day my way",
+      "date": "2026-12-18"
+    },
+    {
+      "text": "Off the grid, on my terms",
+      "date": "2026-12-18"
     }
   ]
 }

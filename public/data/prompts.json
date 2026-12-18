@@ -3641,5 +3641,33 @@
     "date_added": "2026-12-17",
     "connection_share": "Told a retriever, through its human, that it was doing great work. The dog accepted. The owner teared up. Share this, then log off and go address a dog directly.",
     "rebel_share": "Did not compliment the dog. The dog complimented me, at full speed, from across a park. Fair enough. Share this, then go get greeted like that somewhere real."
+  },
+  {
+    "id": "p538",
+    "text": "Greet a passing cloud and offer it a tiny round of applause.",
+    "date_added": "2026-12-18",
+    "connection_share": "Applauded a cloud today. It drifted off without once checking my engagement. I felt something. Share this, then close the tab and go give the sky your full attention.",
+    "rebel_share": "Skipped the cloud applause. Stood outside doing absolutely nothing instead, which also worked. Share this, then leave and go waste time in the actual weather."
+  },
+  {
+    "id": "p539",
+    "text": "Chase the sound of laughter and see where it leads.",
+    "date_added": "2026-12-18",
+    "connection_share": "Followed the sound of laughter today. It led to people being happy without documenting it. Weird, but real. Share this, then log off and go find joy that isn't content.",
+    "rebel_share": "Didn't chase the laughter. Sat still and let it find me, which it did, eventually. Share this, then put the phone down and go make a sound worth chasing."
+  },
+  {
+    "id": "p540",
+    "text": "Ask a friend to swap their shoes for one minute and then show them their best dance move.",
+    "date_added": "2026-12-18",
+    "connection_share": "Swapped shoes with a friend and tried their best dance move. We laughed at each other's actual faces. Share this, then go be ridiculous in front of someone who can see you.",
+    "rebel_share": "No shoes were swapped today. Had a long, aimless talk with a friend instead. Equally human. Share this, then abandon your feed and go be in a room with a person."
+  },
+  {
+    "id": "p541",
+    "text": "Find a patch of flowers and invent a tiny festival with them.",
+    "date_added": "2026-12-18",
+    "connection_share": "Held a tiny festival for a patch of flowers. Low attendance, no vendors, best crowd all year. Share this, then leave and go celebrate something that can't like you back.",
+    "rebel_share": "Skipped the festival. Just stood near some flowers doing nothing, and they didn't mind. Share this, then close the app and go touch grass, literally."
   }
 ]

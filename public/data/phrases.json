@@ -1395,6 +1395,26 @@
     {
       "id": "c349",
       "text": "Me, myself, and I showed up"
+    },
+    {
+      "id": "c350",
+      "text": "Count me in for today"
+    },
+    {
+      "id": "c351",
+      "text": "Today, I said yes"
+    },
+    {
+      "id": "c352",
+      "text": "Prompt accepted, mission complete"
+    },
+    {
+      "id": "c353",
+      "text": "Check me off as done"
+    },
+    {
+      "id": "c354",
+      "text": "Today counts, because I showed up"
     }
   ],
   "rebel": [
@@ -3173,6 +3193,22 @@
     {
       "id": "r444",
       "text": "Today's agenda: whatever I wanted"
+    },
+    {
+      "id": "r445",
+      "text": "I wandered where my wonder wanted"
+    },
+    {
+      "id": "r446",
+      "text": "I wrote today's story myself"
+    },
+    {
+      "id": "r447",
+      "text": "I ran the day my way"
+    },
+    {
+      "id": "r448",
+      "text": "Off the grid, on my terms"
     }
   ]
 }
