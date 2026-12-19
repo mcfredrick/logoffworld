@@ -1,14 +1,6 @@
 {
   "connection": [
     {
-      "text": "I checked in with myself today",
-      "date": "2026-09-19"
-    },
-    {
-      "text": "I met today with open arms",
-      "date": "2026-09-19"
-    },
-    {
       "text": "I finished the task",
       "date": "2026-09-20"
     },
@@ -591,37 +583,21 @@
     {
       "text": "Today counts, because I showed up",
       "date": "2026-12-18"
+    },
+    {
+      "text": "I brought my whole self today",
+      "date": "2026-12-19"
+    },
+    {
+      "text": "I made today count",
+      "date": "2026-12-19"
+    },
+    {
+      "text": "I did today proud",
+      "date": "2026-12-19"
     }
   ],
   "rebel": [
-    {
-      "text": "I chased my own curiosity instead",
-      "date": "2026-09-19"
-    },
-    {
-      "text": "My joy needed no instructions",
-      "date": "2026-09-19"
-    },
-    {
-      "text": "I picked my own perfect adventure",
-      "date": "2026-09-19"
-    },
-    {
-      "text": "The prompt waited while I played",
-      "date": "2026-09-19"
-    },
-    {
-      "text": "I made today gloriously mine",
-      "date": "2026-09-19"
-    },
-    {
-      "text": "I danced past the plan today",
-      "date": "2026-09-19"
-    },
-    {
-      "text": "My own path beat the prompt",
-      "date": "2026-09-19"
-    },
     {
       "text": "I found happiness offline",
       "date": "2026-09-20"
@@ -1305,6 +1281,22 @@
     {
       "text": "Off the grid, on my terms",
       "date": "2026-12-18"
+    },
+    {
+      "text": "I took the road less prompted",
+      "date": "2026-12-19"
+    },
+    {
+      "text": "I colored outside the lines today",
+      "date": "2026-12-19"
+    },
+    {
+      "text": "I wandered off the beaten path",
+      "date": "2026-12-19"
+    },
+    {
+      "text": "I logged off and leveled up",
+      "date": "2026-12-19"
     }
   ]
 }

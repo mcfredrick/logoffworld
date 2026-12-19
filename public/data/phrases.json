@@ -1415,6 +1415,18 @@
     {
       "id": "c354",
       "text": "Today counts, because I showed up"
+    },
+    {
+      "id": "c355",
+      "text": "I brought my whole self today"
+    },
+    {
+      "id": "c356",
+      "text": "I made today count"
+    },
+    {
+      "id": "c357",
+      "text": "I did today proud"
     }
   ],
   "rebel": [
@@ -3209,6 +3221,22 @@
     {
       "id": "r448",
       "text": "Off the grid, on my terms"
+    },
+    {
+      "id": "r449",
+      "text": "I took the road less prompted"
+    },
+    {
+      "id": "r450",
+      "text": "I colored outside the lines today"
+    },
+    {
+      "id": "r451",
+      "text": "I wandered off the beaten path"
+    },
+    {
+      "id": "r452",
+      "text": "I logged off and leveled up"
     }
   ]
 }
