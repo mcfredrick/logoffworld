@@ -1,14 +1,6 @@
 {
   "connection": [
     {
-      "text": "I finished the task",
-      "date": "2026-09-20"
-    },
-    {
-      "text": "I completed my part",
-      "date": "2026-09-20"
-    },
-    {
       "text": "I checked off today's vibe",
       "date": "2026-09-21"
     },
@@ -595,13 +587,33 @@
     {
       "text": "I did today proud",
       "date": "2026-12-19"
+    },
+    {
+      "text": "I took my turn and nailed the prompt",
+      "date": "2026-12-20"
+    },
+    {
+      "text": "I did the prompt and showed up for the win",
+      "date": "2026-12-20"
+    },
+    {
+      "text": "I stepped in, did my part, and signed off",
+      "date": "2026-12-20"
+    },
+    {
+      "text": "I met the moment and made it mine",
+      "date": "2026-12-20"
+    },
+    {
+      "text": "I did the thing, showed up, and I'm glad",
+      "date": "2026-12-20"
+    },
+    {
+      "text": "I came for the prompt and left satisfied",
+      "date": "2026-12-20"
     }
   ],
   "rebel": [
-    {
-      "text": "I found happiness offline",
-      "date": "2026-09-20"
-    },
     {
       "text": "I went off-grid and felt alive",
       "date": "2026-09-21"
@@ -1297,6 +1309,14 @@
     {
       "text": "I logged off and leveled up",
       "date": "2026-12-19"
+    },
+    {
+      "text": "I made today mine, all mine",
+      "date": "2026-12-20"
+    },
+    {
+      "text": "I winged it and it was wonderful",
+      "date": "2026-12-20"
     }
   ]
 }
