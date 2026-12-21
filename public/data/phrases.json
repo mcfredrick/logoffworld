@@ -1451,6 +1451,22 @@
     {
       "id": "c363",
       "text": "I came for the prompt and left satisfied"
+    },
+    {
+      "id": "c364",
+      "text": "I logged off and showed up today"
+    },
+    {
+      "id": "c365",
+      "text": "I closed the tab, opened my day"
+    },
+    {
+      "id": "c366",
+      "text": "I showed up, phone down today"
+    },
+    {
+      "id": "c367",
+      "text": "I unplugged and got present today"
     }
   ],
   "rebel": [
@@ -3269,6 +3285,10 @@
     {
       "id": "r454",
       "text": "I winged it and it was wonderful"
+    },
+    {
+      "id": "r455",
+      "text": "I built my own little joy"
     }
   ]
 }

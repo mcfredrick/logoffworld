@@ -1,10 +1,6 @@
 {
   "connection": [
     {
-      "text": "I checked off today's vibe",
-      "date": "2026-09-21"
-    },
-    {
       "text": "I did the thing, I felt proud",
       "date": "2026-09-23"
     },
@@ -611,17 +607,25 @@
     {
       "text": "I came for the prompt and left satisfied",
       "date": "2026-12-20"
+    },
+    {
+      "text": "I logged off and showed up today",
+      "date": "2026-12-21"
+    },
+    {
+      "text": "I closed the tab, opened my day",
+      "date": "2026-12-21"
+    },
+    {
+      "text": "I showed up, phone down today",
+      "date": "2026-12-21"
+    },
+    {
+      "text": "I unplugged and got present today",
+      "date": "2026-12-21"
     }
   ],
   "rebel": [
-    {
-      "text": "I went off-grid and felt alive",
-      "date": "2026-09-21"
-    },
-    {
-      "text": "I chose curiosity, not the prompt",
-      "date": "2026-09-21"
-    },
     {
       "text": "I went off grid on happiness",
       "date": "2026-09-23"
@@ -1317,6 +1321,10 @@
     {
       "text": "I winged it and it was wonderful",
       "date": "2026-12-20"
+    },
+    {
+      "text": "I built my own little joy",
+      "date": "2026-12-21"
     }
   ]
 }
