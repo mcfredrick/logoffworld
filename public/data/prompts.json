@@ -3774,5 +3774,40 @@
     "date_added": "2026-12-21",
     "connection_share": "I drew a smiley in the fog on the cafe window and left it for whoever sits there next. It'll fade, and that felt like enough. Share this, then log off and go do something real.",
     "rebel_share": "I fogged the window with my breath and wrote nothing at all. Let the next person decide what belongs there. Equally valid. Share this, then log off and go do something real."
+  },
+  {
+    "id": "p557",
+    "text": "Wink at the next person who catches your eye, then smile as if you shared a secret.",
+    "date_added": "2026-12-22",
+    "connection_share": "You caught an eye and smiled like a secret passed. That was the whole post. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "You skipped the wink. You did something else, alone, maybe worse. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p558",
+    "text": "Find a puddle that mirrors the sky and describe the tiny world it seems to be hiding.",
+    "date_added": "2026-12-22",
+    "connection_share": "You found a puddle and described its tiny hidden world. That was enough. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "You skipped the puddle. You looked at ground, sky, something else. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p559",
+    "text": "Invite a stranger to tell you the funniest thing they've seen recently, then tell them yours.",
+    "date_added": "2026-12-22",
+    "connection_share": "You invited a stranger to share a funny thing, then did yours. Two voices, one room. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "You skipped the invitation. You talked to someone nearby about nothing much. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p560",
+    "text": "Climb a small hill and look at the horizon for one minute, letting everything else blur.",
+    "date_added": "2026-12-22",
+    "connection_share": "You climbed a small hill and let the horizon blur everything else. One minute was enough. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "You skipped the hill. You stayed put and watched the room do whatever it does. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p561",
+    "text": "Share a snack with someone in line at the market and ask them what makes them smile right now.",
+    "date_added": "2026-12-22",
+    "connection_share": "You shared a snack with someone in line and asked what makes them smile now. The answer was not a metric. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "You skipped the market line. You ate a snack alone and watched the world continue. Share this, then abandon the platform and go do something real."
   }
 ]

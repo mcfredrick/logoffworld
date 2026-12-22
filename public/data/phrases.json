@@ -1467,6 +1467,10 @@
     {
       "id": "c367",
       "text": "I unplugged and got present today"
+    },
+    {
+      "id": "c368",
+      "text": "I gave it a shot today"
     }
   ],
   "rebel": [
@@ -3289,6 +3293,10 @@
     {
       "id": "r455",
       "text": "I built my own little joy"
+    },
+    {
+      "id": "r456",
+      "text": "I set my own sunshine into motion"
     }
   ]
 }
