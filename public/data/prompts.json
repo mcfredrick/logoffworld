@@ -3809,5 +3809,40 @@
     "date_added": "2026-12-22",
     "connection_share": "You shared a snack with someone in line and asked what makes them smile now. The answer was not a metric. Share this, then abandon the platform and go do something real.",
     "rebel_share": "You skipped the market line. You ate a snack alone and watched the world continue. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p562",
+    "text": "Spot a leaf that looks ridiculously pleased with itself and send it a silent round of applause.",
+    "date_added": "2026-12-23",
+    "connection_share": "You spotted a leaf ridiculously pleased with itself and gave it a silent round of applause. It felt real. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "You did not spot a leaf or send it applause. You looked at the ground. It felt real. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p563",
+    "text": "Greet a stranger with a dramatic whisper and see if they join the mystery.",
+    "date_added": "2026-12-23",
+    "connection_share": "You greeted a stranger with a dramatic whisper. They joined the mystery. It felt real. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "You did not greet a stranger with a dramatic whisper. You passed someone and kept your mouth shut. It felt real. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p564",
+    "text": "Follow a dandelion's fluffy wishes until someone nearby makes you laugh.",
+    "date_added": "2026-12-23",
+    "connection_share": "You followed a dandelion's fluffy wishes until someone nearby made you laugh. It felt real. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "You did not follow a dandelion's fluffy wishes. You stood still and someone made you laugh. It felt real. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p565",
+    "text": "Bring a handful of sidewalk chalk to a park bench and offer a tiny mural to whoever sits down.",
+    "date_added": "2026-12-23",
+    "connection_share": "You brought a handful of sidewalk chalk to a park bench and offered a tiny mural to whoever sat down. It felt real. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "You did not bring sidewalk chalk to a park bench. You sat on a bench and drew nothing. It felt real. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p566",
+    "text": "Ask the next person you pass what makes them grin, then repeat their answer with joy.",
+    "date_added": "2026-12-23",
+    "connection_share": "You asked the next person you pass what makes them grin, then repeated their answer with joy. It felt real. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "You did not ask the next person what makes them grin. You repeated your own answer with joy. It felt real. Share this, then abandon the platform and go do something real."
   }
 ]

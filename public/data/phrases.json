@@ -1471,6 +1471,14 @@
     {
       "id": "c368",
       "text": "I gave it a shot today"
+    },
+    {
+      "id": "c369",
+      "text": "I did the thing, more or less"
+    },
+    {
+      "id": "c370",
+      "text": "I did enough to count"
     }
   ],
   "rebel": [
@@ -3297,6 +3305,22 @@
     {
       "id": "r456",
       "text": "I set my own sunshine into motion"
+    },
+    {
+      "id": "r457",
+      "text": "I turned a blank moment into my own joy"
+    },
+    {
+      "id": "r458",
+      "text": "I chose my own path today and loved it"
+    },
+    {
+      "id": "r459",
+      "text": "I made my own rules for a radiant day"
+    },
+    {
+      "id": "r460",
+      "text": "I found my own adventure when I looked away"
     }
   ]
 }
