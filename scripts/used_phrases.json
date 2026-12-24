@@ -1,10 +1,6 @@
 {
   "connection": [
     {
-      "text": "I had fun with today's prompt",
-      "date": "2026-09-24"
-    },
-    {
       "text": "I completed the task today",
       "date": "2026-09-25"
     },
@@ -631,21 +627,21 @@
     {
       "text": "I did enough to count",
       "date": "2026-12-23"
+    },
+    {
+      "text": "I showed up, and the day already feels lighter",
+      "date": "2026-12-24"
+    },
+    {
+      "text": "I did the thing today, and it was worth it",
+      "date": "2026-12-24"
+    },
+    {
+      "text": "I answered the call, and I followed through",
+      "date": "2026-12-24"
     }
   ],
   "rebel": [
-    {
-      "text": "I wrote my own prompt",
-      "date": "2026-09-24"
-    },
-    {
-      "text": "I'm skipping prompts to play",
-      "date": "2026-09-24"
-    },
-    {
-      "text": "I'm loving my off-path vibe",
-      "date": "2026-09-24"
-    },
     {
       "text": "I skipped prompts, found joy",
       "date": "2026-09-25"
@@ -1345,6 +1341,22 @@
     {
       "text": "I found my own adventure when I looked away",
       "date": "2026-12-23"
+    },
+    {
+      "text": "I invented a tiny festival in my living room",
+      "date": "2026-12-24"
+    },
+    {
+      "text": "I chose my own kind of wonderful today",
+      "date": "2026-12-24"
+    },
+    {
+      "text": "I did a joyful thing that no one told me",
+      "date": "2026-12-24"
+    },
+    {
+      "text": "I found my own spark and let it sing",
+      "date": "2026-12-24"
     }
   ]
 }

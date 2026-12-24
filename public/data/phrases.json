@@ -1479,6 +1479,18 @@
     {
       "id": "c370",
       "text": "I did enough to count"
+    },
+    {
+      "id": "c371",
+      "text": "I showed up, and the day already feels lighter"
+    },
+    {
+      "id": "c372",
+      "text": "I did the thing today, and it was worth it"
+    },
+    {
+      "id": "c373",
+      "text": "I answered the call, and I followed through"
     }
   ],
   "rebel": [
@@ -3321,6 +3333,22 @@
     {
       "id": "r460",
       "text": "I found my own adventure when I looked away"
+    },
+    {
+      "id": "r461",
+      "text": "I invented a tiny festival in my living room"
+    },
+    {
+      "id": "r462",
+      "text": "I chose my own kind of wonderful today"
+    },
+    {
+      "id": "r463",
+      "text": "I did a joyful thing that no one told me"
+    },
+    {
+      "id": "r464",
+      "text": "I found my own spark and let it sing"
     }
   ]
 }

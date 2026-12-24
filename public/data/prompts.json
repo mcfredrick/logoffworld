@@ -3844,5 +3844,26 @@
     "date_added": "2026-12-23",
     "connection_share": "You asked the next person you pass what makes them grin, then repeated their answer with joy. It felt real. Share this, then abandon the platform and go do something real.",
     "rebel_share": "You did not ask the next person what makes them grin. You repeated your own answer with joy. It felt real. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p567",
+    "text": "Spin in a slow circle until you find a new favorite color and share it with someone.",
+    "date_added": "2026-12-24",
+    "connection_share": "I spun in a slow circle until I found a new favorite color, then I showed someone. The feed can wait. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped the spin and the color. I went outside and found a patch of sunlight. The feed can wait. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p568",
+    "text": "Follow a leaf as it drifts and cheer for its journey.",
+    "date_added": "2026-12-24",
+    "connection_share": "I followed a leaf as it drifted and cheered for its journey. The feed can wait. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I did not follow a leaf. I watched a cloud instead. The feed can wait. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p569",
+    "text": "Trade a funny joke with the next person you pass on the path.",
+    "date_added": "2026-12-24",
+    "connection_share": "I traded a funny joke with the next person I passed on the path. The feed can wait. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I did not trade a joke. I told a stranger about my shoelace. The feed can wait. Share this, then abandon the platform and go do something real."
   }
 ]
