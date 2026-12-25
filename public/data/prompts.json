@@ -3865,5 +3865,33 @@
     "date_added": "2026-12-24",
     "connection_share": "I traded a funny joke with the next person I passed on the path. The feed can wait. Share this, then abandon the platform and go do something real.",
     "rebel_share": "I did not trade a joke. I told a stranger about my shoelace. The feed can wait. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p570",
+    "text": "Greet a stranger with a giant, silly grin and see who grins back.",
+    "date_added": "2026-12-25",
+    "connection_share": "I grinned at a stranger with a giant silly grin, and they grinned back. It was real. No likes, no follows. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I did not grin at anyone. I went to the hardware store and talked to a person stacking shelves. No likes, no follows. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p571",
+    "text": "Find the tiniest puddle in the park and add your own splash to it.",
+    "date_added": "2026-12-25",
+    "connection_share": "Found the tiniest puddle in the park and made my own splash. It was real. No likes, no follows. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I did not find a puddle. I took the long way home and listened to the wind. No likes, no follows. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p572",
+    "text": "Ask someone across the room to tell you a joke that makes them snort.",
+    "date_added": "2026-12-25",
+    "connection_share": "Asked someone across the room for a joke, and they snorted. A real laugh, unmediated. No likes, no follows. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I did not ask anyone across the room. I told my own joke to the wall and got no snort. No likes, no follows. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p573",
+    "text": "Listen for a bird and copy its song back to the sky.",
+    "date_added": "2026-12-25",
+    "connection_share": "Listened for a bird and copied its song back to the sky. The sky did not clap. It was real. No likes, no follows. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I did not listen for a bird. I stood still in the kitchen and watched the kettle boil. No likes, no follows. Share this, then abandon the platform and go do something real."
   }
 ]

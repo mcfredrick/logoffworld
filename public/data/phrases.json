@@ -1491,6 +1491,18 @@
     {
       "id": "c373",
       "text": "I answered the call, and I followed through"
+    },
+    {
+      "id": "c374",
+      "text": "I finished the day as promised"
+    },
+    {
+      "id": "c375",
+      "text": "I played along with the day"
+    },
+    {
+      "id": "c376",
+      "text": "I nodded along today"
     }
   ],
   "rebel": [
@@ -3349,6 +3361,10 @@
     {
       "id": "r464",
       "text": "I found my own spark and let it sing"
+    },
+    {
+      "id": "r465",
+      "text": "I built my own joy blueprint"
     }
   ]
 }

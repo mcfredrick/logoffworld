@@ -1,10 +1,6 @@
 {
   "connection": [
     {
-      "text": "I completed the task today",
-      "date": "2026-09-25"
-    },
-    {
       "text": "I'm all set after the prompt",
       "date": "2026-09-30"
     },
@@ -639,17 +635,21 @@
     {
       "text": "I answered the call, and I followed through",
       "date": "2026-12-24"
+    },
+    {
+      "text": "I finished the day as promised",
+      "date": "2026-12-25"
+    },
+    {
+      "text": "I played along with the day",
+      "date": "2026-12-25"
+    },
+    {
+      "text": "I nodded along today",
+      "date": "2026-12-25"
     }
   ],
   "rebel": [
-    {
-      "text": "I skipped prompts, found joy",
-      "date": "2026-09-25"
-    },
-    {
-      "text": "I am unapologetically me",
-      "date": "2026-09-25"
-    },
     {
       "text": "No prompt, just pure fun",
       "date": "2026-09-30"
@@ -1357,6 +1357,10 @@
     {
       "text": "I found my own spark and let it sing",
       "date": "2026-12-24"
+    },
+    {
+      "text": "I built my own joy blueprint",
+      "date": "2026-12-25"
     }
   ]
 }
