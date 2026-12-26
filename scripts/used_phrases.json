@@ -647,6 +647,14 @@
     {
       "text": "I nodded along today",
       "date": "2026-12-25"
+    },
+    {
+      "text": "I clocked in for today",
+      "date": "2026-12-26"
+    },
+    {
+      "text": "I didn't ghost on today",
+      "date": "2026-12-26"
     }
   ],
   "rebel": [
@@ -1361,6 +1369,10 @@
     {
       "text": "I built my own joy blueprint",
       "date": "2026-12-25"
+    },
+    {
+      "text": "I played by my own rules",
+      "date": "2026-12-26"
     }
   ]
 }

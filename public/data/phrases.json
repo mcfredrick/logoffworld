@@ -1503,6 +1503,14 @@
     {
       "id": "c376",
       "text": "I nodded along today"
+    },
+    {
+      "id": "c377",
+      "text": "I clocked in for today"
+    },
+    {
+      "id": "c378",
+      "text": "I didn't ghost on today"
     }
   ],
   "rebel": [
@@ -3365,6 +3373,10 @@
     {
       "id": "r465",
       "text": "I built my own joy blueprint"
+    },
+    {
+      "id": "r466",
+      "text": "I played by my own rules"
     }
   ]
 }
