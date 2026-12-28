@@ -1511,6 +1511,14 @@
     {
       "id": "c378",
       "text": "I didn't ghost on today"
+    },
+    {
+      "id": "c379",
+      "text": "I took the leap and made it"
+    },
+    {
+      "id": "c380",
+      "text": "I answered the call and kept it light"
     }
   ],
   "rebel": [
@@ -3377,6 +3385,30 @@
     {
       "id": "r466",
       "text": "I played by my own rules"
+    },
+    {
+      "id": "r467",
+      "text": "My day, my rules, my joy"
+    },
+    {
+      "id": "r468",
+      "text": "I let my day surprise me"
+    },
+    {
+      "id": "r469",
+      "text": "Today belonged entirely to me"
+    },
+    {
+      "id": "r470",
+      "text": "I made spontaneity my compass"
+    },
+    {
+      "id": "r471",
+      "text": "I threw the schedule out the window"
+    },
+    {
+      "id": "r472",
+      "text": "Off-script and absolutely thriving"
     }
   ]
 }
