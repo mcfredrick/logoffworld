@@ -3963,5 +3963,26 @@
     "date_added": "2026-12-28",
     "connection_share": "Asked my friend to teach me her silly kitchen dance. Copied her badly and gloriously until we were both crying with laughter. Share this, then log off and dance badly with someone real.",
     "rebel_share": "Nobody taught me anything. Invented my own dance in the yard, part goose, part windmill. The neighbor's dog joined in. Real enough. Share this, then log off and move like nobody's watching."
+  },
+  {
+    "id": "p584",
+    "text": "Greet the nearest person with a wink and see if they laugh.",
+    "date_added": "2026-12-29",
+    "connection_share": "Winked at the nearest person. They laughed. Share this. Then abandon the platform and go do something real.",
+    "rebel_share": "Skipped the wink. Walked to the corner and back. Share this. Then abandon the platform and go do something real."
+  },
+  {
+    "id": "p585",
+    "text": "Find a puddle and invent a tiny adventure for the frog who might visit tomorrow.",
+    "date_added": "2026-12-29",
+    "connection_share": "Found a puddle. Invented a tiny adventure for the frog who might visit tomorrow. Share this. Then abandon the platform and go do something real.",
+    "rebel_share": "Skipped the puddle. Sat on a bench. Share this. Then abandon the platform and go do something real."
+  },
+  {
+    "id": "p586",
+    "text": "Dance with a tree for ten seconds and let the wind applaud.",
+    "date_added": "2026-12-29",
+    "connection_share": "Danced with a tree for ten seconds. The wind applauded. Share this. Then abandon the platform and go do something real.",
+    "rebel_share": "Skipped the tree. Danced with a chair instead. Share this. Then abandon the platform and go do something real."
   }
 ]

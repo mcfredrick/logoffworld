@@ -1519,6 +1519,10 @@
     {
       "id": "c380",
       "text": "I answered the call and kept it light"
+    },
+    {
+      "id": "c381",
+      "text": "I stepped up when it mattered"
     }
   ],
   "rebel": [
@@ -3409,6 +3413,26 @@
     {
       "id": "r472",
       "text": "Off-script and absolutely thriving"
+    },
+    {
+      "id": "r473",
+      "text": "I built my own fun without waiting for permission"
+    },
+    {
+      "id": "r474",
+      "text": "I made something nobody expected me to make"
+    },
+    {
+      "id": "r475",
+      "text": "My own idea was the best idea today"
+    },
+    {
+      "id": "r476",
+      "text": "I did my own weird wonderful thing"
+    },
+    {
+      "id": "r477",
+      "text": "I stepped off the path and laughed out loud"
     }
   ]
 }
