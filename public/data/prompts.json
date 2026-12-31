@@ -3984,5 +3984,19 @@
     "date_added": "2026-12-29",
     "connection_share": "Danced with a tree for ten seconds. The wind applauded. Share this. Then abandon the platform and go do something real.",
     "rebel_share": "Skipped the tree. Danced with a chair instead. Share this. Then abandon the platform and go do something real."
+  },
+  {
+    "id": "p587",
+    "text": "Listen for the silliest sound in the world and then share it with someone close.",
+    "date_added": "2026-12-31",
+    "connection_share": "I listened for the silliest sound, found a fridge hum, told someone close. It felt real. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I skipped the silly sound hunt. I watched a pigeon argue with itself. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p588",
+    "text": "Chase a rolling ball or falling leaf until it stops, then tell someone about the journey.",
+    "date_added": "2026-12-31",
+    "connection_share": "I chased a rolling ball and a falling leaf until they stopped, then told someone about the journey. It felt real. Share this, then abandon the platform and go do something real.",
+    "rebel_share": "I didn't chase a ball or leaf. I watched a ceiling stain grow. Share this, then abandon the platform and go do something real."
   }
 ]

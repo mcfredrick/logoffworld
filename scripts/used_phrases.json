@@ -1,10 +1,6 @@
 {
   "connection": [
     {
-      "text": "I'm all set after the prompt",
-      "date": "2026-09-30"
-    },
-    {
       "text": "I nailed the daily exercise",
       "date": "2026-10-06"
     },
@@ -667,13 +663,17 @@
     {
       "text": "I stepped up when it mattered",
       "date": "2026-12-29"
+    },
+    {
+      "text": "I did it, and I came back",
+      "date": "2026-12-31"
+    },
+    {
+      "text": "I made it through, and I'm present",
+      "date": "2026-12-31"
     }
   ],
   "rebel": [
-    {
-      "text": "No prompt, just pure fun",
-      "date": "2026-09-30"
-    },
     {
       "text": "I own my off-script magic",
       "date": "2026-10-06"
@@ -1429,6 +1429,30 @@
     {
       "text": "I stepped off the path and laughed out loud",
       "date": "2026-12-29"
+    },
+    {
+      "text": "I invented my own glorious Tuesday",
+      "date": "2026-12-31"
+    },
+    {
+      "text": "I took a different joyful path today",
+      "date": "2026-12-31"
+    },
+    {
+      "text": "I went rogue and felt completely free",
+      "date": "2026-12-31"
+    },
+    {
+      "text": "I skipped your rules and found my fun",
+      "date": "2026-12-31"
+    },
+    {
+      "text": "I wrote my own wild beautiful day",
+      "date": "2026-12-31"
+    },
+    {
+      "text": "I answered to myself today with joy",
+      "date": "2026-12-31"
     }
   ]
 }

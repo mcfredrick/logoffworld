@@ -1523,6 +1523,14 @@
     {
       "id": "c381",
       "text": "I stepped up when it mattered"
+    },
+    {
+      "id": "c382",
+      "text": "I did it, and I came back"
+    },
+    {
+      "id": "c383",
+      "text": "I made it through, and I'm present"
     }
   ],
   "rebel": [
@@ -3433,6 +3441,30 @@
     {
       "id": "r477",
       "text": "I stepped off the path and laughed out loud"
+    },
+    {
+      "id": "r478",
+      "text": "I invented my own glorious Tuesday"
+    },
+    {
+      "id": "r479",
+      "text": "I took a different joyful path today"
+    },
+    {
+      "id": "r480",
+      "text": "I went rogue and felt completely free"
+    },
+    {
+      "id": "r481",
+      "text": "I skipped your rules and found my fun"
+    },
+    {
+      "id": "r482",
+      "text": "I wrote my own wild beautiful day"
+    },
+    {
+      "id": "r483",
+      "text": "I answered to myself today with joy"
     }
   ]
 }
