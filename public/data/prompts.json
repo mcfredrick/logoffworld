@@ -3998,5 +3998,40 @@
     "date_added": "2026-12-31",
     "connection_share": "I chased a rolling ball and a falling leaf until they stopped, then told someone about the journey. It felt real. Share this, then abandon the platform and go do something real.",
     "rebel_share": "I didn't chase a ball or leaf. I watched a ceiling stain grow. Share this, then abandon the platform and go do something real."
+  },
+  {
+    "id": "p589",
+    "text": "Let a leaf hitch a ride on your shoulder and introduce it to your neighborhood.",
+    "date_added": "2027-01-01",
+    "connection_share": "I carried a leaf three blocks and introduced it to a fire hydrant. Silly, then strangely tender. Share this, then put the phone down and let something small happen to you.",
+    "rebel_share": "I skipped the leaf. I stared at one instead until I forgot what I was doing. Also real. Share this, then leave this place and do something you can't screenshot."
+  },
+  {
+    "id": "p590",
+    "text": "Dance with your shadow at golden hour and let it lead.",
+    "date_added": "2027-01-01",
+    "connection_share": "My shadow led. I followed it badly through the park until the light died. Nobody saw, which was the point. Share this, then close the app and let something invisible lead you somewhere.",
+    "rebel_share": "I didn't dance with my shadow. I danced with my reflection in a puddle at dusk. It was worse at leading. Share this, then close the app and dance with whatever's available."
+  },
+  {
+    "id": "p591",
+    "text": "Clap for the bus driver like they just finished the best concert ever.",
+    "date_added": "2027-01-01",
+    "connection_share": "I clapped for the bus driver. Everyone looked. She bowed. Genuinely bowed. Share this, then put the phone down and applaud somebody in person.",
+    "rebel_share": "I skipped the clapping. I thanked the driver quietly instead, which felt right for me. Share this, then log off and thank someone however you thank people."
+  },
+  {
+    "id": "p592",
+    "text": "Ask a kid what their favorite bug is and take notes like a serious scientist.",
+    "date_added": "2027-01-01",
+    "connection_share": "A kid told me her favorite bug is the rolly poly because it carries its house. I took notes, serious scientist style. Share this, then close this app and interview a small expert.",
+    "rebel_share": "I didn't ask any kids. I asked an old man about crows instead. He had notes. Share this, then log off and ask someone old something small."
+  },
+  {
+    "id": "p593",
+    "text": "Pick up a rock that calls to you and give it a name.",
+    "date_added": "2027-01-01",
+    "connection_share": "The rock called. I named it Gerald. It sits on my desk now, judging my screen time. Share this, then abandon this feed and go meet a rock.",
+    "rebel_share": "I didn't pick up a rock. I picked up a bottle cap and named it Gerald instead. Rocks are overrated. Share this, then log off and name whatever the street offers you."
   }
 ]

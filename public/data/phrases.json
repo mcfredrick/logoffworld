@@ -1531,6 +1531,30 @@
     {
       "id": "c383",
       "text": "I made it through, and I'm present"
+    },
+    {
+      "id": "c384",
+      "text": "I came, I saw, I logged off"
+    },
+    {
+      "id": "c385",
+      "text": "Today didn't stand a chance"
+    },
+    {
+      "id": "c386",
+      "text": "I showed up messy and all"
+    },
+    {
+      "id": "c387",
+      "text": "Consider today handled"
+    },
+    {
+      "id": "c388",
+      "text": "Done and dusted, prompt complete"
+    },
+    {
+      "id": "c389",
+      "text": "I logged off with something to show"
     }
   ],
   "rebel": [
@@ -3465,6 +3489,14 @@
     {
       "id": "r483",
       "text": "I answered to myself today with joy"
+    },
+    {
+      "id": "r484",
+      "text": "I unplugged the prompt, plugged into life"
+    },
+    {
+      "id": "r485",
+      "text": "My rules, my rhythm, my day"
     }
   ]
 }
