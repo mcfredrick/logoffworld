@@ -1555,6 +1555,10 @@
     {
       "id": "c389",
       "text": "I logged off with something to show"
+    },
+    {
+      "id": "c390",
+      "text": "I showed up with bells on"
     }
   ],
   "rebel": [
@@ -3497,6 +3501,18 @@
     {
       "id": "r485",
       "text": "My rules, my rhythm, my day"
+    },
+    {
+      "id": "r486",
+      "text": "I skipped the script and found sunshine"
+    },
+    {
+      "id": "r487",
+      "text": "Off-prompt and thriving anyway"
+    },
+    {
+      "id": "r488",
+      "text": "No prompt needed, just pure living"
     }
   ]
 }

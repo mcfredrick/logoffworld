@@ -4033,5 +4033,40 @@
     "date_added": "2027-01-01",
     "connection_share": "The rock called. I named it Gerald. It sits on my desk now, judging my screen time. Share this, then abandon this feed and go meet a rock.",
     "rebel_share": "I didn't pick up a rock. I picked up a bottle cap and named it Gerald instead. Rocks are overrated. Share this, then log off and name whatever the street offers you."
+  },
+  {
+    "id": "p594",
+    "text": "Introduce yourself to the nearest tree and tell it your favorite tree fact.",
+    "date_added": "2027-01-02",
+    "connection_share": "Told the birch my favorite fact: trees feed each other through roots when one is sick. It didn't reply. No need. Share this, then log off and go tell a tree something true.",
+    "rebel_share": "Didn't introduce myself to the tree. Sat under it instead, letting it say nothing while I said nothing back. Share this, then log off and go sit somewhere quiet with one."
+  },
+  {
+    "id": "p595",
+    "text": "Ask the next dog you see what its favorite snack is—imagine its answer.",
+    "date_added": "2027-01-02",
+    "connection_share": "Asked the terrier at the park its favorite snack. It stared like I was slow, then wagged, so: cheese. Share this, then log off and go ask a dog something the internet can't.",
+    "rebel_share": "Didn't ask the dog anything. It smelled my hand, decided I was fine, and we watched traffic like old men on a porch. Share this, then log off and go be acceptable to a dog."
+  },
+  {
+    "id": "p596",
+    "text": "Make up a secret handshake and teach it to someone today.",
+    "date_added": "2027-01-02",
+    "connection_share": "Made up a secret handshake with my brother: bumps, spin, nod. He got it wrong twice, which made it ours. Share this, then log off and teach someone something stupid and sacred.",
+    "rebel_share": "Never got to the handshake. Shook my dad's hand goodbye, old-fashioned, which startled us both, which was the point. Share this, then log off and go startle someone you love."
+  },
+  {
+    "id": "p597",
+    "text": "Salute the sun like an old friend who just walked into the room.",
+    "date_added": "2027-01-02",
+    "connection_share": "Saluted the sun like an old friend at the door. It didn't wave back, but the neighbor's curtain twitched. Share this, then log off and go greet something bigger than the feed.",
+    "rebel_share": "Didn't salute the sun. Nodded at it instead, like someone you've known too long to make a fuss. It understood, or didn't. Share this, then log off and go be casual with the sky."
+  },
+  {
+    "id": "p598",
+    "text": "Find the curviest stick on the ground and declare it the best stick you've ever seen.",
+    "date_added": "2027-01-02",
+    "connection_share": "Found the curviest stick on the ground and declared it the best stick I've ever seen. A jogger agreed. Share this, then log off and go find a stick worth talking about.",
+    "rebel_share": "Skipped the curviest stick. Found a plain straight one and decided it deserved love too. It leans by my door now. Share this, then log off and go champion something ordinary."
   }
 ]
